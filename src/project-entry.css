@@ -1,0 +1,61 @@
+/* Entering a project on foot. The tram and quick view keep their own reveal. */
+body.inside-project :is(#walk-hud, #street-page .controls, #street-page .header, #street-page .walk-pad, #rail-sound) {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity .18s, visibility 0s .18s;
+}
+.project-light {
+  --cx: 50%; --cy: 50%; --bloom: 0;
+  position: fixed; inset: 0; z-index: 10; pointer-events: none; overflow: hidden; opacity: 0;
+  background: radial-gradient(ellipse 44% 70% at var(--cx) var(--cy), #fff2bd 0%, #ffcf87a6 33%, #ffac5200 85%);
+}
+.project-light::before {
+  content: ''; position: absolute; inset: 0; opacity: var(--bloom);
+  background: radial-gradient(ellipse at center, #fff9da, #ffe1b6 67%, #efbc91);
+}
+.project-light i {
+  position: absolute; top: var(--cy); left: var(--cx);
+}
+.project-light.floral i {
+  aspect-ratio: 1.55;
+  border-radius: 78% 28% 68% 42% / 70% 30% 75% 36%;
+  background-image: radial-gradient(ellipse at 26% 30%, #fff9, transparent 65%), linear-gradient(24deg, #d1484944, transparent 55%);
+  box-shadow: inset -2px -1px 5px #cb4b4b22, inset 1px 2px 3px #fff5;
+}
+/* Light spilling from each door and the matching project title. */
+.project-light.scentsory {
+  background: radial-gradient(ellipse 44% 64% at var(--cx) var(--cy), #9bfaff, #b26cfe94 48%, transparent);
+}
+.project-light.scentsory::before {
+  background: radial-gradient(ellipse at 43% 40%, #aceeff, #8684f9 36%, #5c32ab 70%, #291449);
+}
+.project-light.scentsory i {
+  aspect-ratio: 1; border-radius: 50%; background: #ecffff;
+  box-shadow: 0 0 1.3vmin .45vmin #62f5ff, inset .32vmin -.24vmin .72vmin #7ddbf0;
+}
+.project-light.scentsory i:nth-child(3n) {
+  background: #e5a2ff; box-shadow: 0 0 1.8vmin .7vmin #b887ff;
+}
+.project-light.dinner {
+  background: radial-gradient(ellipse 47% 63% at var(--cx) var(--cy), #ffeeb6, #ffb04799 48%, transparent);
+}
+.project-light.dinner::before {
+  background: radial-gradient(ellipse at center, #fff1b7, #ffbd70 44%, #b43136 92%);
+}
+.project-light.dinner i {
+  aspect-ratio: 1; background:#ffeb9c; border-radius: 50%; box-shadow: 0 0 1.2vmin .4vmin #ffbd4b;
+}
+.project-light.dinner i:nth-child(odd) {
+  background:#fff8cf; clip-path:polygon(50% 0%,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%);
+}
+.project-light.zephyr {
+  background: radial-gradient(ellipse 55% 70% at var(--cx) var(--cy), #fffbc6, #a9ffe899 44%, transparent);
+}
+.project-light.zephyr::before {
+  background: linear-gradient(165deg,#7fd6ea 5%,#defbf1 48%,#fff3ac 75%,#b2db70);
+}
+.project-light.zephyr i {
+  aspect-ratio: 2.1; border-radius: 95% 0 95% 0; background:linear-gradient(#dcf46c 48%,#fff7b0 49% 52%,#80be4e 53%);
+}
+.project-light.zephyr i:nth-child(3n) {background:linear-gradient(#85e4ad 48%,#e6ffc5 49% 52%,#38a888 53%)}
+.project-light.zephyr i:nth-child(4n) {background:linear-gradient(#ffec88 48%,#fffbe4 49% 52%,#ffc455 53%)}

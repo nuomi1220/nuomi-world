@@ -1,0 +1,1308 @@
+#works-shortcut {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: fixed;
+  z-index: 7;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  border: 1px solid #ffffff75;
+  border-radius: 24px;
+  min-height: 44px;
+  padding: 0 17px;
+  font: 700 13px/1.2 var(--text);
+  background: #142442;
+  color: #fff9e7;
+  box-shadow: 0 2px 0 #101c3940;
+}
+#works-shortcut svg {
+  color: #ffdb37;
+  width: 14px;
+}
+body #works-shortcut:hover {
+  background: #344769;
+  color: white;
+}
+body:has(#home-actions:not([hidden])) #works-shortcut,
+body.inside-project #works-shortcut {
+  display: none;
+}
+body:has(#loading) #works-shortcut {
+  left: max(18px, env(safe-area-inset-left));
+  right: auto;
+  display: flex;
+}
+body.walking #works-shortcut {
+  bottom: auto;
+  top: max(18px, env(safe-area-inset-top));
+  right: max(75px, calc(env(safe-area-inset-right) + 75px));
+}
+#portfolio-dialog {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: none;
+  overflow: hidden;
+  color-scheme: light;
+  overscroll-behavior: contain;
+  touch-action: auto;
+}
+#portfolio-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+#portfolio-dialog::backdrop {
+  background: #142442;
+}
+#portfolio-dialog .pf-scroll {
+  flex: 1;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--rule) var(--base);
+  min-height: 0;
+  touch-action: pan-y pinch-zoom;
+}
+#portfolio-dialog .pf-bar {
+  padding-top: env(safe-area-inset-top);
+  flex: none;
+}
+#portfolio-dialog .pf-content {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+#portfolio-dialog * {
+  box-sizing: border-box;
+  user-select: text;
+}
+#portfolio-dialog :is(a, button, img, svg) {
+  user-select: none;
+}
+#portfolio-dialog button:hover {
+  background: none;
+}
+#portfolio-dialog {
+  --head:88px;
+  --nav:66px;
+  --yellow:#ffdb37;
+  --base:#faf9f4;
+  --ink:#142442;
+  --sub:#4c596d;
+  --rule:#ced0cb;
+  --soft:#eeeee8;
+  --link:#164b99;
+  --accent:#2cabbc;
+}
+#portfolio-dialog {
+  margin: 0;
+  font: 16px/1.75 var(--text);
+  background: var(--base);
+  color: var(--ink);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+#portfolio-dialog.dark {
+  color-scheme: dark;
+  --base:#131e32;
+  --ink:#f6f5ef;
+  --sub:#c1c8d6;
+  --rule:#3d485d;
+  --soft:#243146;
+  --link:#a6d9ff;
+  --accent:#68cce2;
+}
+#portfolio-dialog button,
+#portfolio-dialog a {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+#portfolio-dialog button,
+#portfolio-dialog :where(button:hover) {
+  padding: 0;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  flex: none;
+  color: inherit;
+}
+#portfolio-dialog button:focus-visible,
+#portfolio-dialog a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+#portfolio-dialog .pf-scroll:focus {
+  outline: 0;
+}
+#portfolio-dialog .frame {
+  max-width: 1440px;
+  width: 88%;
+  margin: 0 auto;
+}
+#portfolio-dialog header {
+  position: sticky;
+  top: 0;
+  background: var(--base);
+  z-index: 4;
+  border-bottom: 1px solid var(--rule);
+}
+#portfolio-dialog .bar,
+#portfolio-dialog .tools,
+#portfolio-dialog .openIndex,
+#portfolio-dialog .brand,
+#portfolio-dialog .pf-label,
+#portfolio-dialog .chapters,
+#portfolio-dialog figcaption,
+#portfolio-dialog .endnav > div,
+#portfolio-dialog .next,
+#portfolio-dialog footer {
+  display: flex;
+  align-items: center;
+}
+#portfolio-dialog .bar {
+  height: calc(var(--head) - 1px);
+  justify-content: space-between;
+  gap: 14px;
+}
+#portfolio-dialog .brand {
+  gap: 4px;
+  letter-spacing: -.055em;
+  font-size: 21px;
+  font-weight: 1000;
+  line-height: 1;
+  min-height: 44px;
+}
+#portfolio-dialog .brand span {
+  font-weight: 400;
+  letter-spacing: -.045em;
+}
+#portfolio-dialog .tools {
+  gap: 16px;
+}
+#portfolio-dialog .openIndex {
+  gap: 10px;
+  font-size: 14px;
+  min-height: 44px;
+  font-weight: 600;
+}
+#portfolio-dialog #night {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+}
+#portfolio-dialog #night:hover,
+#portfolio-dialog .art:hover span {
+  background: var(--yellow);
+  color: #142442;
+}
+#portfolio-dialog #rail {
+  width: min(44vw, 550px);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  position: relative;
+}
+#portfolio-dialog #rail::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: 12.5%;
+  width: 75%;
+  height: 2px;
+  background: #e85148;
+}
+#portfolio-dialog #rail a {
+  display: grid;
+  justify-items: center;
+  min-height: 48px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -.02em;
+  line-height: 1.3;
+  z-index: 1;
+}
+#portfolio-dialog #rail a i {
+  height: 32px;
+  width: 31px;
+  display: grid;
+  place-items: center;
+}
+#portfolio-dialog #rail a i:empty::before {
+  content: "";
+  display: block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #47c9de;
+  outline: 3px solid var(--base);
+}
+#portfolio-dialog #rail a:hover i:empty::before {
+  background: var(--yellow);
+  outline: 2px solid var(--ink);
+}
+#portfolio-dialog #rail a[aria-current] {
+  font-weight: bold;
+}
+#portfolio-dialog h1,
+#portfolio-dialog h2,
+#portfolio-dialog p,
+#portfolio-dialog dl,
+#portfolio-dialog dd,
+#portfolio-dialog figure {
+  margin: 0;
+  color: inherit;
+  background: transparent;
+  padding: 0;
+  border: 0;
+  -webkit-text-stroke: 0;
+}
+#portfolio-dialog .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 41fr) minmax(0, 59fr);
+  grid-template-rows: auto 1fr;
+  column-gap: 5.2%;
+  padding: clamp(46px, 5vw, 86px) 0 clamp(36px, 3.8vw, 62px);
+}
+#portfolio-dialog .pf-label,
+#portfolio-dialog figcaption b,
+#portfolio-dialog .chapters > span {
+  font: 600 13px/1.5 var(--code);
+  letter-spacing: .055em;
+}
+#portfolio-dialog .pf-label {
+  gap: 16px;
+}
+#portfolio-dialog .pf-label strong {
+  color: #142442;
+  background: var(--yellow);
+  padding: 5px 13px;
+  border-radius: 4px;
+  white-space: nowrap;
+  clip-path: polygon(0 0, 100% 0, 100% 38%, 96% 50%, 100% 62%, 100% 100%, 0 100%, 0 62%, 4% 50%, 0 38%);
+}
+#portfolio-dialog .pf-label em {
+  background: var(--rule);
+  height: 1px;
+  width: 40px;
+}
+#portfolio-dialog h1 {
+  font: 820 clamp(60px, 7vw, 115px)/1 var(--text);
+  letter-spacing: -.05em;
+  margin: 26px 0 14px -0.045em;
+}
+#portfolio-dialog [data-k=floral] h1 {
+  font-size: clamp(54px, 6.6vw, 112px);
+  font-weight: 800;
+}
+#portfolio-dialog [data-k=dinner] h1 {
+  font-size: clamp(46px, 5.3vw, 94px);
+}
+#portfolio-dialog h2 {
+  font-size: clamp(20px, 1.7vw, 28px);
+  line-height: 1.45;
+  letter-spacing: .02em;
+}
+#portfolio-dialog .intro p,
+#portfolio-dialog .caption p,
+#portfolio-dialog .all p {
+  font-size: clamp(16px, 1.18vw, 19px);
+  line-height: 1.9;
+  color: var(--sub);
+  margin-top: 20px;
+  max-width: 27em;
+  text-wrap: pretty;
+}
+#portfolio-dialog .intro {
+  align-self: start;
+}
+#portfolio-dialog .info {
+  align-self: end;
+  padding: 32px 0 23px;
+}
+#portfolio-dialog dl {
+  display: grid;
+  grid-template-columns: 6em 1fr;
+  gap: 9px 2px;
+  font-size: 14px;
+  border-top: 1px dashed var(--rule);
+  padding: 18px 0 14px;
+}
+#portfolio-dialog dt,
+#portfolio-dialog figcaption,
+#portfolio-dialog .note,
+#portfolio-dialog footer {
+  color: var(--sub);
+}
+#portfolio-dialog .external {
+  display: inline-flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 14px;
+  min-height: 44px;
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+}
+#portfolio-dialog .external:hover,
+#portfolio-dialog .album:hover,
+#portfolio-dialog .openIndex:hover,
+#portfolio-dialog .endnav a:hover,
+#portfolio-dialog footer button:hover {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#portfolio-dialog .hero figure {
+  grid-column: 2;
+  grid-row: 1/-1;
+  align-self: center;
+}
+#portfolio-dialog .art {
+  position: relative;
+  display: block;
+  cursor: zoom-in;
+  overflow: hidden;
+  width: 100%;
+  background: var(--soft);
+  border-radius: 14px;
+}
+#portfolio-dialog .art img,
+#portfolio-dialog .cards img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform .35s;
+}
+#portfolio-dialog .art span {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  background: #142442a6;
+  color: white;
+  border-radius: 50%;
+  font: 22px var(--text);
+}
+#portfolio-dialog .hero .art {
+  border-radius: clamp(26px, 3.4vw, 55px);
+}
+#portfolio-dialog .hero img {
+  aspect-ratio: 1.41;
+  object-fit: cover;
+}
+#portfolio-dialog [data-k=zephyr] .hero img,
+#portfolio-dialog [data-k=zephyr] .set:not(.exhibition) img,
+#portfolio-dialog .cards [data-k=zephyr] img {
+  object-fit: contain;
+  background: #e4f2ef;
+  padding: 14px;
+}
+#portfolio-dialog [data-k=floral] .hero img {
+  object-position: 50% 24%;
+}
+#portfolio-dialog figcaption {
+  min-height: 42px;
+  font-size: 13px;
+  gap: 14px;
+  padding-top: 7px;
+  line-height: 1.6;
+}
+#portfolio-dialog figcaption b {
+  font-size: 12px;
+  color: var(--ink);
+}
+#portfolio-dialog .album {
+  margin-left: auto;
+  min-height: 42px;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+}
+#portfolio-dialog .chapters {
+  gap: clamp(28px, 4vw, 72px);
+  position: sticky;
+  top: 0;
+  height: var(--nav);
+  z-index: 3;
+  background: var(--base);
+  border-block: 1px solid var(--rule);
+}
+#portfolio-dialog .chapters button {
+  display: flex;
+  position: relative;
+  align-items: center;
+  min-height: 44px;
+  gap: 10px;
+  color: var(--sub);
+  font-size: 15px;
+  white-space: nowrap;
+}
+#portfolio-dialog .chapters button[aria-current] {
+  color: var(--ink);
+  font-weight: bold;
+}
+#portfolio-dialog .chapters button:before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--rule);
+}
+#portfolio-dialog .chapters button[aria-current]:before {
+  background: var(--yellow);
+  box-shadow: 0 0 0 2px var(--ink);
+}
+#portfolio-dialog .chapters button:hover:before {
+  background: #47c9de;
+}
+#portfolio-dialog .chapters > span {
+  margin-left: auto;
+}
+#portfolio-dialog .story {
+  padding: clamp(42px, 5.2vw, 90px) 0;
+  border-bottom: 1px solid var(--rule);
+}
+#portfolio-dialog .caption {
+  display: grid;
+  grid-template-columns: 43% 1fr;
+  gap: 5%;
+  align-items: center;
+  margin-bottom: 40px;
+}
+#portfolio-dialog .caption h2 {
+  font-size: clamp(26px, 2.55vw, 42px);
+  margin-top: 12px;
+  letter-spacing: -.025em;
+}
+#portfolio-dialog .caption .pf-label {
+  color: var(--sub);
+}
+#portfolio-dialog .caption p {
+  margin: 0;
+  max-width: 35em;
+}
+#portfolio-dialog .set {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  align-items: center;
+}
+#portfolio-dialog .set.items1 {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 960px;
+  margin: auto;
+}
+#portfolio-dialog .set img {
+  max-height: 640px;
+  object-fit: contain;
+}
+#portfolio-dialog [data-k=scentsory] .items2 {
+  grid-template-columns: 64fr 36fr;
+}
+#portfolio-dialog [data-k=floral] .items1 .art,
+#portfolio-dialog [data-k=floral] .items2 figure:first-child:has(img[width="1880"]) .art {
+  background: #2f3226;
+  padding: 4vw;
+}
+#portfolio-dialog [data-k=floral] .items2 figure:first-child:has(img[width="1880"]) .art {
+  padding: 0;
+}
+#portfolio-dialog [data-k=zephyr] .items3 figure:last-child,
+#portfolio-dialog [data-k=dinner] .items3 figure:first-child {
+  grid-column: 1/-1;
+  max-width: 880px;
+  width: 100%;
+  margin: auto;
+}
+#portfolio-dialog .note {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 24px;
+}
+#portfolio-dialog .endnav > div,
+#portfolio-dialog footer {
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 20px 0;
+}
+#portfolio-dialog .endnav a:not(.next),
+#portfolio-dialog footer button {
+  line-height: 44px;
+}
+#portfolio-dialog .next {
+  gap: 32px;
+  background: var(--soft);
+  border-radius: 24px;
+  padding: 30px;
+  margin-bottom: 55px;
+}
+#portfolio-dialog .next img {
+  width: 18%;
+  max-width: 210px;
+  border-radius: 12px;
+}
+#portfolio-dialog .next h2,
+#portfolio-dialog .cards h2 {
+  font: 850 clamp(32px, 3.7vw, 62px)/1.1 var(--text);
+  letter-spacing: -.05em;
+  margin: 9px 0;
+}
+#portfolio-dialog .next strong {
+  margin-left: auto;
+  width: 60px;
+  aspect-ratio: 1;
+  color: #142442;
+  border-radius: 50%;
+  background: var(--yellow);
+  display: grid;
+  place-items: center;
+  font-size: 33px;
+}
+#portfolio-dialog .next:hover strong {
+  transform: translateX(3px);
+}
+#portfolio-dialog .endnav .next:hover {
+  text-decoration: none;
+}
+#portfolio-dialog footer {
+  border-top: 1px solid var(--rule);
+  font-size: 13px;
+}
+#portfolio-dialog .all {
+  padding: clamp(38px, 6.4vh, 82px) 0 5vw;
+  min-height: calc(100svh - var(--head) - 90px);
+}
+#portfolio-dialog .all h1 {
+  font: bold clamp(36px, 4vw, 64px)/1.2 var(--text);
+  letter-spacing: -.045em;
+}
+#portfolio-dialog .all > p {
+  max-width: none;
+  margin-top: 10px;
+}
+#portfolio-dialog .cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2vw;
+  margin-top: clamp(30px, 5vh, 64px);
+}
+#portfolio-dialog .cards a > div {
+  border-radius: 22px;
+  overflow: hidden;
+}
+#portfolio-dialog .cards img {
+  width: 100%;
+  aspect-ratio: 1.05;
+  object-fit: cover;
+}
+#portfolio-dialog .cards .pf-label {
+  margin-top: 22px;
+  color: var(--sub);
+}
+#portfolio-dialog .cards h2 {
+  font-size: clamp(24px, 2.5vw, 44px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#portfolio-dialog .cards h2 small {
+  font: normal 19px var(--text);
+}
+#portfolio-dialog .cards p {
+  margin-top: 8px;
+  font-size: 15px;
+}
+@media (hover: hover) {
+  #portfolio-dialog .cards a:hover img,
+  #portfolio-dialog .art:hover img {
+    transform: scale(1.018);
+  }
+}
+@media (max-width: 1100px) {
+  #portfolio-dialog .frame {
+    width: 92%;
+  }
+  #portfolio-dialog .hero {
+    column-gap: 4%;
+  }
+  #portfolio-dialog .hero img {
+    aspect-ratio: 1.15;
+  }
+  #portfolio-dialog .info {
+    padding-top: 20px;
+  }
+  #portfolio-dialog .intro p {
+    margin-top: 14px;
+  }
+  #portfolio-dialog .brand {
+    font-size: 18px;
+  }
+  #portfolio-dialog .cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+  #portfolio-dialog .cards img {
+    aspect-ratio: 1.35;
+  }
+}
+@media (max-width: 900px) {
+  #portfolio-dialog .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+  #portfolio-dialog .hero img {
+    aspect-ratio: 1;
+  }
+  #portfolio-dialog .intro h1 {
+    font-size: 6.5vw;
+  }
+  #portfolio-dialog .intro p {
+    font-size: 15px;
+  }
+  #portfolio-dialog .info dl {
+    font-size: 13px;
+    grid-template-columns: 5.2em 1fr;
+  }
+  #portfolio-dialog .tools {
+    gap: 8px;
+  }
+  #portfolio-dialog #rail {
+    width: 48vw;
+  }
+  #portfolio-dialog #rail a {
+    font-size: 11px;
+  }
+  #portfolio-dialog .hero figcaption b {
+    display: none;
+  }
+  #portfolio-dialog .next p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  #portfolio-dialog {
+    --head:64px;
+    --nav:56px;
+  }
+  #portfolio-dialog .frame {
+    width: calc(100% - 40px);
+  }
+  #portfolio-dialog #rail {
+    display: none;
+  }
+  #portfolio-dialog .tools {
+    gap: 12px;
+  }
+  #portfolio-dialog .brand {
+    font-size: 17px;
+  }
+  #portfolio-dialog .openIndex {
+    font-size: 13px;
+    gap: 7px;
+  }
+  #portfolio-dialog .openIndex svg {
+    width: 14px;
+  }
+  #portfolio-dialog .bar {
+    gap: 0;
+  }
+  #portfolio-dialog #night {
+    background: none;
+    margin-right: -9px;
+  }
+  #portfolio-dialog .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 29px 0 21px;
+    gap: 0;
+  }
+  #portfolio-dialog .hero .pf-label {
+    font-size: 12px;
+    gap: 12px;
+  }
+  #portfolio-dialog .pf-label strong {
+    padding: 3px 11px;
+  }
+  #portfolio-dialog .hero h1,
+  #portfolio-dialog .hero .intro h1 {
+    font-size: clamp(49px, 14.8vw, 83px);
+    margin: 16px 0 7px;
+    line-height: 1.05;
+  }
+  #portfolio-dialog [data-k=dinner] .hero .intro h1 {
+    font-size: 12.5vw;
+  }
+  #portfolio-dialog .hero h2 {
+    font-size: 18px;
+  }
+  #portfolio-dialog .hero p {
+    max-width: 35em;
+    line-height: 1.8;
+    margin-top: 12px;
+  }
+  #portfolio-dialog .hero figure {
+    width: 100%;
+    margin: 21px 0 0;
+    order: 2;
+  }
+  #portfolio-dialog .info {
+    order: 3;
+    padding: 0;
+    width: 100%;
+  }
+  #portfolio-dialog .hero img {
+    aspect-ratio: 1.55;
+  }
+  #portfolio-dialog .art {
+    border-radius: 10px;
+  }
+  #portfolio-dialog .hero .art {
+    border-radius: 23px;
+  }
+  #portfolio-dialog .art span {
+    right: 10px;
+    bottom: 10px;
+    width: 33px;
+    height: 33px;
+  }
+  #portfolio-dialog figcaption {
+    padding: 0;
+    font-size: 12px;
+    line-height: 1.5;
+    gap: 3px;
+    min-height: 36px;
+  }
+  #portfolio-dialog .album {
+    font-size: 12px;
+    min-height: 44px;
+  }
+  #portfolio-dialog dl,
+  #portfolio-dialog .info dl {
+    padding: 14px 0 6px;
+    gap: 5px 0;
+    font-size: 13px;
+  }
+  #portfolio-dialog .external {
+    font-size: 13px;
+    min-height: 44px;
+  }
+  #portfolio-dialog .chapters {
+    gap: 0;
+    justify-content: space-between;
+  }
+  #portfolio-dialog .chapters button {
+    font-size: 13px;
+    gap: 6px;
+  }
+  #portfolio-dialog .chapters button:before {
+    width: 6px;
+    height: 6px;
+  }
+  #portfolio-dialog .chapters > span {
+    display: none;
+  }
+  #portfolio-dialog .story {
+    padding: 32px 0;
+  }
+  #portfolio-dialog .caption {
+    display: block;
+    margin-bottom: 21px;
+  }
+  #portfolio-dialog .caption p {
+    font-size: 15px;
+    margin-top: 10px;
+  }
+  #portfolio-dialog .caption h2 {
+    font-size: 25px;
+    margin-top: 7px;
+  }
+  #portfolio-dialog .set,
+  #portfolio-dialog [data-k=scentsory] .items2 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  #portfolio-dialog .set figure {
+    width: 100%;
+  }
+  #portfolio-dialog .set img {
+    max-height: 420px;
+  }
+  #portfolio-dialog .note {
+    text-align: left;
+    font-size: 12px;
+  }
+  #portfolio-dialog .next {
+    padding: 15px;
+    gap: 15px;
+    border-radius: 15px;
+    margin-bottom: 32px;
+  }
+  #portfolio-dialog .next img {
+    width: 25%;
+    border-radius: 6px;
+  }
+  #portfolio-dialog .next h2 {
+    font-size: 26px;
+    margin: 4px 0;
+  }
+  #portfolio-dialog .next p {
+    display: none;
+  }
+  #portfolio-dialog .next strong {
+    width: 35px;
+    flex-shrink: 0;
+    font-size: 21px;
+  }
+  #portfolio-dialog .next span {
+    font-size: 11px;
+  }
+  #portfolio-dialog footer,
+  #portfolio-dialog .endnav > div {
+    padding: 12px 0;
+    font-size: 12px;
+  }
+  #portfolio-dialog .all {
+    padding: 30px 0;
+  }
+  #portfolio-dialog .all p {
+    font-size: 14px;
+  }
+  #portfolio-dialog .all h1 {
+    margin-top: 14px;
+  }
+  #portfolio-dialog .cards {
+    display: block;
+    margin-top: 24px;
+  }
+  #portfolio-dialog .cards a {
+    display: grid;
+    grid-template-columns: 28% 1fr;
+    column-gap: 14px;
+    align-items: center;
+    padding: 17px 0;
+    border-top: 1px solid var(--rule);
+  }
+  #portfolio-dialog .cards a > div {
+    grid-area: 1/1/4/2;
+    border-radius: 12px;
+  }
+  #portfolio-dialog .cards img {
+    aspect-ratio: 1;
+  }
+  #portfolio-dialog .cards .pf-label {
+    margin: 0;
+    font-size: 11px;
+  }
+  #portfolio-dialog .cards h2 {
+    font-size: 25px;
+    margin: 4px 0;
+  }
+  #portfolio-dialog .cards p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 0;
+  }
+}
+@media (max-width: 365px) {
+  #portfolio-dialog .frame {
+    width: calc(100% - 30px);
+  }
+  #portfolio-dialog .chapters button {
+    font-size: 12px;
+  }
+  #portfolio-dialog .chapters button:not([aria-current]):before {
+    display: none;
+  }
+  #portfolio-dialog .hero figcaption {
+    font-size: 11px;
+  }
+  #portfolio-dialog .next img {
+    display: none;
+  }
+  #portfolio-dialog .brand {
+    font-size: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #portfolio-dialog *,
+  #portfolio-dialog *:before,
+  #portfolio-dialog *:after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+#portfolio-dialog .pf-close {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  margin-left: -10px;
+}
+#portfolio-dialog .pf-close:hover {
+  background: var(--soft);
+}
+#portfolio-dialog .notes {
+  margin: 32px auto 0;
+  max-width: 900px;
+  border-block: 1px dashed var(--rule);
+  font-size: 15px;
+  line-height: 1.95;
+}
+#portfolio-dialog summary {
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 0;
+}
+#portfolio-dialog summary::-webkit-details-marker {
+  display: none;
+}
+#portfolio-dialog summary:after {
+  content: "+";
+  font: 20px var(--code);
+}
+#portfolio-dialog details[open] summary:after {
+  content: "\2212";
+}
+#portfolio-dialog .notes div {
+  padding: 0 0 14px;
+  color: var(--sub);
+}
+#portfolio-dialog .notes p {
+  margin: 0 0 12px;
+  max-width: 50em;
+}
+#portfolio-dialog .notes dl {
+  grid-template-columns: 30% 1fr;
+  gap: 1em;
+}
+#portfolio-dialog .notes dt {
+  font-weight: 700;
+}
+#portfolio-dialog .notes dd {
+  white-space: pre-line;
+}
+#portfolio-dialog .set.items5 {
+  grid-template-columns: 1fr 1fr .78fr;
+}
+#portfolio-dialog .set.items5 figure:last-child {
+  grid-column: 3;
+  grid-row: 1/3;
+}
+#portfolio-dialog .set img {
+  height: auto;
+}
+#portfolio-dialog .cards [data-k=floral] img {
+  object-position: 50% 28%;
+}
+#portfolio-dialog .cards [data-k=zephyr] img {
+  height: 100%;
+  aspect-ratio: 1.05;
+}
+#portfolio-dialog .cards a:hover h2 {
+  color: var(--link);
+}
+#portfolio-dialog .cards a {
+  min-width: 0;
+}
+#portfolio-dialog .chapters button {
+  flex: none;
+}
+#portfolio-dialog .hero h1 {
+  font-weight: 820;
+}
+#portfolio-dialog [data-k=dinner] h1 {
+  letter-spacing: -.065em;
+}
+#portfolio-dialog .chapters {
+  gap: clamp(16px, 3.6vw, 65px);
+}
+#portfolio-dialog .hero .art,
+#portfolio-dialog .set .art {
+  line-height: 0;
+  background: var(--soft);
+}
+#portfolio-dialog [data-k=floral] .items1 .art {
+  background: #2f3226;
+}
+#portfolio-dialog .cards img {
+  height: auto;
+}
+#portfolio-dialog .art:hover span {
+  color: #142442;
+  background: var(--yellow);
+}
+@media (max-width: 950px) {
+  #portfolio-dialog .chapters > span {
+    display: none;
+  }
+  #portfolio-dialog .tools {
+    gap: 8px;
+  }
+  #portfolio-dialog .pf-close { margin-right:0; }
+  #portfolio-dialog .openIndex span {
+    display: none;
+  }
+  #portfolio-dialog .openIndex {
+    justify-content: center;
+    min-width: 40px;
+  }
+}
+@media (max-width: 760px) {
+  #portfolio-dialog .tools {
+    gap: 5px;
+  }
+  #portfolio-dialog .pf-close {
+    margin-left: 0;
+  }
+  #portfolio-dialog .openIndex span {
+    display: inline;
+  }
+  #portfolio-dialog .chapters {
+    gap: 0;
+    justify-content: space-between;
+  }
+  #portfolio-dialog .chapters button {
+    font-size: clamp(11px, 3.3vw, 13px);
+  }
+  #portfolio-dialog [data-k=zephyr] .chapters button {
+    font-size: clamp(11px, 3.1vw, 13px);
+  }
+  #portfolio-dialog [data-k=zephyr] .chapters button:not([aria-current]):before {
+    display: none;
+  }
+  #portfolio-dialog .cards [data-k=zephyr] img {
+    aspect-ratio: 1;
+  }
+  #portfolio-dialog .notes dl {
+    display: block;
+  }
+  #portfolio-dialog .notes dd {
+    margin-bottom: 12px;
+  }
+  #portfolio-dialog .hero h1 {
+    font-size: min(14vw, 78px);
+  }
+  #portfolio-dialog [data-k=dinner] .hero h1 {
+    font-size: min(12vw, 73px);
+  }
+  #portfolio-dialog .notes {
+    font-size: 14px;
+    margin-top: 16px;
+  }
+}
+@media (max-width: 450px) {
+  body.walking #works-shortcut {
+    width: 44px;
+    justify-content: center;
+    padding: 0;
+  }
+  body.walking #works-shortcut span {
+    display: none;
+  }
+  #portfolio-dialog .brand {
+    font-size: 16px;
+  }
+}
+@media (max-width: 365px) {
+  #portfolio-dialog .openIndex span {
+    display: none;
+  }
+  #portfolio-dialog .hero figcaption {
+    flex-wrap: wrap;
+  }
+}
+.pf-gallery {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+}
+.pf-gallery::backdrop {
+  background: transparent;
+}
+.pf-gallery .pswp {
+  --pswp-bg: #0e131f;
+}
+body .pf-gallery button.pswp__button:hover {
+  background: transparent;
+}
+.pf-gallery .pswp__button {
+  flex: none;
+  border-radius: 0;
+}
+.pf-gallery .pswp__top-bar {
+  top: env(safe-area-inset-top);
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+}
+.pf-gallery .pswp__counter {
+  font-family: var(--code);
+}
+.pf-gallery,
+.pf-gallery .pswp__error-msg {
+  font-family: var(--text);
+}
+
+/* Keep the route fixed when the index action appears or disappears. */
+@media (min-width:951px) {
+  #portfolio-dialog .bar { display:grid; grid-template-columns:1fr auto 1fr; }
+  #portfolio-dialog .tools { justify-self:end; }
+  #portfolio-dialog .brand { justify-self:start; }
+}
+@media (min-width:1101px) and (max-height:800px) {
+  #portfolio-dialog { --head:74px; --nav:58px; }
+  #portfolio-dialog .all { padding:4.5vh 0; }
+  #portfolio-dialog .all h1 { margin-top:18px; }
+  #portfolio-dialog .cards { margin-top:4vh; }
+  #portfolio-dialog .cards img, #portfolio-dialog .cards [data-k=zephyr] img { aspect-ratio:1.22; }
+  #portfolio-dialog .hero { padding:4.8vh 0 3.2vh; }
+  #portfolio-dialog .hero img { aspect-ratio:1.56; }
+}
+@media (min-width:761px) and (max-width:1100px) {
+  #portfolio-dialog .cards [data-k=zephyr] img { aspect-ratio:1.35; }
+}
+@media (max-width:760px) {
+  #portfolio-dialog .cards [data-k=zephyr] img { height:auto; }
+  #portfolio-dialog .all h1 { margin-top:17px; }
+  #portfolio-dialog .pf-close { margin-right:0; }
+  #portfolio-dialog .tools { margin-right:0; }
+}
+@media (max-width:570px) {
+  body:not(:has(#loading)) #works-shortcut { width:44px; padding:0; justify-content:center; }
+  body:not(:has(#loading)) #works-shortcut span { display:none; }
+}
+@media (pointer:coarse) {
+  #portfolio-dialog .art span { background:#142442bb; color:white; }
+}
+
+@media (max-width:570px) and (min-height:700px) {
+  body:not(.walking):not(:has(#loading)) #works-shortcut { width:auto; padding:0 15px; }
+  body:not(.walking):not(:has(#loading)) #works-shortcut span { display:inline; }
+}
+
+#portfolio-dialog footer { gap:12px; }
+#portfolio-dialog footer button:first-child { text-align:left; line-height:1.45; min-height:44px; flex:0 1 auto; }
+#portfolio-dialog :is(button, a, summary) { -webkit-tap-highlight-color:transparent; }
+#portfolio-dialog .notes summary:focus-visible { outline:3px solid var(--accent); }
+#portfolio-dialog [data-k=zephyr] .story:last-of-type .set { grid-template-columns:minmax(0,1fr); max-width:1050px; margin:auto; }
+#portfolio-dialog .set img { display:block; }
+@media (min-width:761px) {
+  #portfolio-dialog [data-k=zephyr] .project-film + .story .set { max-width:700px; }
+}
+
+/* The poster and the inline player occupy exactly the same space. */
+#portfolio-dialog :is(.film-jump,.film-pill) {
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  min-height:44px;
+  padding:0 18px 0 14px;
+  border-radius:24px;
+  font:700 14px/1.3 var(--text);
+  color:#142442;
+  background:var(--yellow);
+}
+#portfolio-dialog .film-jump:hover,
+#portfolio-dialog .film-cover:hover .film-pill { background:#ffea82; }
+#portfolio-dialog .project-film {
+  max-width: min(1060px, max(320px, calc((100svh - var(--head) - var(--nav) - 112px) * 16 / 9)));
+  margin-inline:auto;
+  padding-top:clamp(22px,4svh,42px);
+}
+#portfolio-dialog .film-screen {
+  position:relative;
+  aspect-ratio:16/9;
+  background:#101c30;
+  overflow:hidden;
+  border-radius:clamp(12px,1.6vw,24px);
+}
+#portfolio-dialog .film-screen :is(video,button,img) {
+  display:block;
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+#portfolio-dialog .film-screen [hidden] { display:none; }
+#portfolio-dialog .film-screen :focus-visible { outline:3px solid var(--yellow); outline-offset:-4px; }
+#portfolio-dialog .film-start {
+  display:flex;
+  position:absolute;
+  inset:auto 0 0;
+  align-items:center;
+  gap:clamp(10px,1vw,18px);
+  color:white;
+  padding:9% 4% 3.5%;
+  font:700 clamp(14px,1.4vw,20px)/1.3 var(--text);
+  background:linear-gradient(transparent,#07142ba8);
+}
+@media (min-width:761px) {
+  #portfolio-dialog .film-start .film-pill {
+    min-height:52px;
+    font-size:16px;
+    border-radius:30px;
+    padding:0 23px 0 18px;
+  }
+}
+#portfolio-dialog .film-start time {
+  margin-left:auto;
+  padding:4px 10px;
+  font:700 clamp(12px,1vw,15px)/1.4 var(--code);
+  background:#101c30c9;
+  border-radius:6px;
+}
+#portfolio-dialog .project-film figcaption { justify-content:space-between; padding-top:2px; }
+#portfolio-dialog .film-status { color:var(--sub); font-size:14px; }
+@media (max-width:1050px) {
+  #portfolio-dialog [data-k=zephyr] .project-actions { gap:0 clamp(10px,2vw,18px); }
+  #portfolio-dialog :is(.film-jump,.film-pill) { padding:0 12px 0 9px; font-size:13px; gap:3px; }
+}
+@media (max-width:365px) {
+  #portfolio-dialog [data-k=zephyr] .project-actions .external { font-size:12px; }
+}
+
+/* Exhibition photographs keep their own colour and edges, separate from the game artwork. */
+#portfolio-dialog .info dd { white-space:pre-line; }
+#portfolio-dialog .project-actions { display:flex; align-items:center; flex-wrap:wrap; gap:0 26px; }
+#portfolio-dialog .chapters .label-short { display:none; }
+#portfolio-dialog .set.exhibition { align-items:start; grid-template-columns:2fr 1fr; }
+#portfolio-dialog .exhibition img { max-height:none; }
+@media (min-width:761px) {
+  #portfolio-dialog .exhibition img { aspect-ratio:3/2; object-fit:cover; object-position:50% 90%; }
+  #portfolio-dialog .exhibition figure:nth-child(even) img { aspect-ratio:3/4; }
+}
+@media (max-width:760px) {
+  #portfolio-dialog .set.exhibition { gap:20px; }
+  #portfolio-dialog .exhibition figcaption { padding-top:6px; min-height:26px; }
+  #portfolio-dialog .project-actions { gap:0 20px; }
+}
+@media (max-width:430px) {
+  #portfolio-dialog .chapters .label-full { display:none; }
+  #portfolio-dialog .chapters .label-short { display:inline; }
+  #portfolio-dialog [data-k=zephyr] .chapters button { font-size:13px; min-width:38px; justify-content:center; }
+  #portfolio-dialog [data-k=zephyr] .chapters button:before { position:absolute; left:50%; bottom:1px; transform:translateX(-50%); }
+}

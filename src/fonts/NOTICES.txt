@@ -1,0 +1,17 @@
+NUOMI WORLD web fonts
+Nunito (variable) and Space Mono by their respective authors, subset for this site.
+https://github.com/google/fonts/tree/main/ofl/nunito
+https://github.com/google/fonts/tree/main/ofl/spacemono
+The outlines used for raised storefront lettering were exported from Nunito at weight 800.
+
+思源柔黑 / Gen Jyuu Gothic Nuomi SC, a modified website subset of Gen Jyuu Gothic 1.002
+by 自家製フォント工房. https://jikasei.me/font/genjyuu/
+Unmapped characters use rounded outlines derived from the parent design, Source Han Sans SC.
+https://github.com/adobe-fonts/source-han-sans
+[Source Han Sans]
+Copyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.
+
+[M+ OUTLINE FONTS]
+Copyright(c) 2015 M+ FONTS PROJECT
+© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Redistributed under SIL OFL 1.1. See accompanying license files.
