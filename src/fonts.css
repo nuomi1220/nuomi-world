@@ -17,23 +17,35 @@
   font-display: block;
 }
 @font-face {
-  font-family: "思源柔黑";
-  src: url("./fonts/GenJyuuGothic-Regular.woff") format("woff");
+  font-family: "Nuomi Han SC";
+  src: url("./fonts/NuomiHanSC-Regular.woff") format("woff");
   font-weight: 400;
   font-display: block;
 }
 @font-face {
-  font-family: "思源柔黑";
-  src: url("./fonts/GenJyuuGothic-Bold.woff") format("woff");
+  font-family: "Nuomi Han SC";
+  src: url("./fonts/NuomiHanSC-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: block;
+}
+@font-face {
+  font-family: "Nuomi Soft SC";
+  src: url("./fonts/NuomiSoftSC-Bold.woff") format("woff");
   font-weight: 700;
   font-display: block;
 }
 :root {
-  --text: "Nunito", "思源柔黑";
-  --code: "Space Mono", "思源柔黑";
+  --text: "Nunito", "Nuomi Han SC", sans-serif;
+  --heading: "Nunito", "Nuomi Soft SC", "Nuomi Han SC", sans-serif;
+  --code: "Space Mono", "Nuomi Han SC", monospace;
+  --zh-heading: 20px;
+  --zh-body: 16px;
+  --zh-caption: 14px;
+  --zh-button: 15px;
 }
 html, body, dialog, button, input, output, textarea, select, option {
   font-family: var(--text);
 }
 kbd, code, pre, samp, time { font-family: var(--code); }
+h1, h2, h3 { font-family: var(--heading); }
 

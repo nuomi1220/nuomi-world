@@ -4,14 +4,8 @@ https://github.com/google/fonts/tree/main/ofl/nunito
 https://github.com/google/fonts/tree/main/ofl/spacemono
 The outlines used for raised storefront lettering were exported from Nunito at weight 800.
 
-思源柔黑 / Gen Jyuu Gothic Nuomi SC, a modified website subset of Gen Jyuu Gothic 1.002
-by 自家製フォント工房. https://jikasei.me/font/genjyuu/
-Unmapped characters use rounded outlines derived from the parent design, Source Han Sans SC.
+Nuomi Han SC (Regular and Bold) is a website subset of Source Han Sans SC.
+Nuomi Soft SC Bold is a lightly rounded adaptation for Chinese headings.
 https://github.com/adobe-fonts/source-han-sans
-[Source Han Sans]
-Copyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.
-
-[M+ OUTLINE FONTS]
-Copyright(c) 2015 M+ FONTS PROJECT
 © 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
 Redistributed under SIL OFL 1.1. See accompanying license files.

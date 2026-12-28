@@ -10,7 +10,7 @@
   border-radius: 24px;
   min-height: 44px;
   padding: 0 17px;
-  font: 700 13px/1.2 var(--text);
+  font: 700 var(--zh-button)/1.2 var(--text);
   background: #142442;
   color: #fff9e7;
   box-shadow: 0 2px 0 #101c3940;
@@ -187,7 +187,7 @@ body.walking #works-shortcut {
 }
 #portfolio-dialog .openIndex {
   gap: 10px;
-  font-size: 14px;
+  font-size: var(--zh-button);
   min-height: 44px;
   font-weight: 600;
 }
@@ -294,7 +294,7 @@ body.walking #works-shortcut {
   width: 40px;
 }
 #portfolio-dialog h1 {
-  font: 820 clamp(60px, 7vw, 115px)/1 var(--text);
+  font: 820 clamp(60px, 7vw, 115px)/1 var(--heading);
   letter-spacing: -.05em;
   margin: 26px 0 14px -0.045em;
 }
@@ -306,14 +306,14 @@ body.walking #works-shortcut {
   font-size: clamp(46px, 5.3vw, 94px);
 }
 #portfolio-dialog h2 {
-  font-size: clamp(20px, 1.7vw, 28px);
+  font-size: clamp(var(--zh-heading), 1.7vw, 28px);
   line-height: 1.45;
   letter-spacing: .02em;
 }
 #portfolio-dialog .intro p,
 #portfolio-dialog .caption p,
 #portfolio-dialog .all p {
-  font-size: clamp(16px, 1.18vw, 19px);
+  font-size: clamp(var(--zh-body), 1.18vw, 19px);
   line-height: 1.9;
   color: var(--sub);
   margin-top: 20px;
@@ -345,7 +345,7 @@ body.walking #works-shortcut {
   display: inline-flex;
   align-items: center;
   font-weight: bold;
-  font-size: 14px;
+  font-size: var(--zh-button);
   min-height: 44px;
   color: var(--link);
   text-decoration: underline;
@@ -414,7 +414,7 @@ body.walking #works-shortcut {
 }
 #portfolio-dialog figcaption {
   min-height: 42px;
-  font-size: 13px;
+  font-size: var(--zh-caption);
   gap: 14px;
   padding-top: 7px;
   line-height: 1.6;
@@ -424,6 +424,7 @@ body.walking #works-shortcut {
   color: var(--ink);
 }
 #portfolio-dialog .album {
+  font-size: var(--zh-button);
   margin-left: auto;
   min-height: 42px;
   font-weight: 600;
@@ -446,7 +447,7 @@ body.walking #works-shortcut {
   min-height: 44px;
   gap: 10px;
   color: var(--sub);
-  font-size: 15px;
+  font-size: var(--zh-button);
   white-space: nowrap;
 }
 #portfolio-dialog .chapters button[aria-current] {
@@ -484,7 +485,7 @@ body.walking #works-shortcut {
 #portfolio-dialog .caption h2 {
   font-size: clamp(26px, 2.55vw, 42px);
   margin-top: 12px;
-  letter-spacing: -.025em;
+  letter-spacing: 0;
 }
 #portfolio-dialog .caption .pf-label {
   color: var(--sub);
@@ -534,7 +535,7 @@ body.walking #works-shortcut {
 #portfolio-dialog .endnav > div,
 #portfolio-dialog footer {
   justify-content: space-between;
-  font-size: 14px;
+  font-size: var(--zh-button);
   padding: 20px 0;
 }
 #portfolio-dialog .endnav a:not(.next),
@@ -555,7 +556,7 @@ body.walking #works-shortcut {
 }
 #portfolio-dialog .next h2,
 #portfolio-dialog .cards h2 {
-  font: 850 clamp(32px, 3.7vw, 62px)/1.1 var(--text);
+  font: 850 clamp(32px, 3.7vw, 62px)/1.1 var(--heading);
   letter-spacing: -.05em;
   margin: 9px 0;
 }
@@ -578,15 +579,14 @@ body.walking #works-shortcut {
 }
 #portfolio-dialog footer {
   border-top: 1px solid var(--rule);
-  font-size: 13px;
 }
 #portfolio-dialog .all {
   padding: clamp(38px, 6.4vh, 82px) 0 5vw;
   min-height: calc(100svh - var(--head) - 90px);
 }
 #portfolio-dialog .all h1 {
-  font: bold clamp(36px, 4vw, 64px)/1.2 var(--text);
-  letter-spacing: -.045em;
+  font: bold clamp(36px, 4vw, 64px)/1.2 var(--heading);
+  letter-spacing: 0;
 }
 #portfolio-dialog .all > p {
   max-width: none;
@@ -622,7 +622,7 @@ body.walking #works-shortcut {
 }
 #portfolio-dialog .cards p {
   margin-top: 8px;
-  font-size: 15px;
+  font-size: var(--zh-body);
 }
 @media (hover: hover) {
   #portfolio-dialog .cards a:hover img,
@@ -667,11 +667,7 @@ body.walking #works-shortcut {
   #portfolio-dialog .intro h1 {
     font-size: 6.5vw;
   }
-  #portfolio-dialog .intro p {
-    font-size: 15px;
-  }
   #portfolio-dialog .info dl {
-    font-size: 13px;
     grid-template-columns: 5.2em 1fr;
   }
   #portfolio-dialog .tools {
@@ -708,7 +704,6 @@ body.walking #works-shortcut {
     font-size: 17px;
   }
   #portfolio-dialog .openIndex {
-    font-size: 13px;
     gap: 7px;
   }
   #portfolio-dialog .openIndex svg {
@@ -744,9 +739,6 @@ body.walking #works-shortcut {
   #portfolio-dialog [data-k=dinner] .hero .intro h1 {
     font-size: 12.5vw;
   }
-  #portfolio-dialog .hero h2 {
-    font-size: 18px;
-  }
   #portfolio-dialog .hero p {
     max-width: 35em;
     line-height: 1.8;
@@ -779,23 +771,19 @@ body.walking #works-shortcut {
   }
   #portfolio-dialog figcaption {
     padding: 0;
-    font-size: 12px;
     line-height: 1.5;
     gap: 3px;
     min-height: 36px;
   }
   #portfolio-dialog .album {
-    font-size: 12px;
     min-height: 44px;
   }
   #portfolio-dialog dl,
   #portfolio-dialog .info dl {
     padding: 14px 0 6px;
     gap: 5px 0;
-    font-size: 13px;
   }
   #portfolio-dialog .external {
-    font-size: 13px;
     min-height: 44px;
   }
   #portfolio-dialog .chapters {
@@ -803,7 +791,6 @@ body.walking #works-shortcut {
     justify-content: space-between;
   }
   #portfolio-dialog .chapters button {
-    font-size: 13px;
     gap: 6px;
   }
   #portfolio-dialog .chapters button:before {
@@ -821,7 +808,6 @@ body.walking #works-shortcut {
     margin-bottom: 21px;
   }
   #portfolio-dialog .caption p {
-    font-size: 15px;
     margin-top: 10px;
   }
   #portfolio-dialog .caption h2 {
@@ -842,7 +828,6 @@ body.walking #works-shortcut {
   }
   #portfolio-dialog .note {
     text-align: left;
-    font-size: 12px;
   }
   #portfolio-dialog .next {
     padding: 15px;
@@ -872,13 +857,9 @@ body.walking #works-shortcut {
   #portfolio-dialog footer,
   #portfolio-dialog .endnav > div {
     padding: 12px 0;
-    font-size: 12px;
   }
   #portfolio-dialog .all {
     padding: 30px 0;
-  }
-  #portfolio-dialog .all p {
-    font-size: 14px;
   }
   #portfolio-dialog .all h1 {
     margin-top: 14px;
@@ -911,7 +892,6 @@ body.walking #works-shortcut {
     margin: 4px 0;
   }
   #portfolio-dialog .cards p {
-    font-size: 13px;
     line-height: 1.5;
     margin-top: 0;
   }
@@ -920,14 +900,8 @@ body.walking #works-shortcut {
   #portfolio-dialog .frame {
     width: calc(100% - 30px);
   }
-  #portfolio-dialog .chapters button {
-    font-size: 12px;
-  }
   #portfolio-dialog .chapters button:not([aria-current]):before {
     display: none;
-  }
-  #portfolio-dialog .hero figcaption {
-    font-size: 11px;
   }
   #portfolio-dialog .next img {
     display: none;
@@ -959,10 +933,11 @@ body.walking #works-shortcut {
   margin: 32px auto 0;
   max-width: 900px;
   border-block: 1px dashed var(--rule);
-  font-size: 15px;
+  font-size: var(--zh-body);
   line-height: 1.95;
 }
 #portfolio-dialog summary {
+  font-size: var(--zh-button);
   font-weight: 700;
   cursor: pointer;
   list-style: none;
@@ -1079,12 +1054,6 @@ body.walking #works-shortcut {
     gap: 0;
     justify-content: space-between;
   }
-  #portfolio-dialog .chapters button {
-    font-size: clamp(11px, 3.3vw, 13px);
-  }
-  #portfolio-dialog [data-k=zephyr] .chapters button {
-    font-size: clamp(11px, 3.1vw, 13px);
-  }
   #portfolio-dialog [data-k=zephyr] .chapters button:not([aria-current]):before {
     display: none;
   }
@@ -1104,7 +1073,6 @@ body.walking #works-shortcut {
     font-size: min(12vw, 73px);
   }
   #portfolio-dialog .notes {
-    font-size: 14px;
     margin-top: 16px;
   }
 }
@@ -1221,7 +1189,7 @@ body .pf-gallery button.pswp__button:hover {
   min-height:44px;
   padding:0 18px 0 14px;
   border-radius:24px;
-  font:700 14px/1.3 var(--text);
+  font:700 var(--zh-button)/1.3 var(--text);
   color:#142442;
   background:var(--yellow);
 }
@@ -1279,10 +1247,7 @@ body .pf-gallery button.pswp__button:hover {
 #portfolio-dialog .film-status { color:var(--sub); font-size:14px; }
 @media (max-width:1050px) {
   #portfolio-dialog [data-k=zephyr] .project-actions { gap:0 clamp(10px,2vw,18px); }
-  #portfolio-dialog :is(.film-jump,.film-pill) { padding:0 12px 0 9px; font-size:13px; gap:3px; }
-}
-@media (max-width:365px) {
-  #portfolio-dialog [data-k=zephyr] .project-actions .external { font-size:12px; }
+  #portfolio-dialog :is(.film-jump,.film-pill) { padding:0 12px 0 9px; gap:3px; }
 }
 
 /* Exhibition photographs keep their own colour and edges, separate from the game artwork. */
@@ -1300,9 +1265,29 @@ body .pf-gallery button.pswp__button:hover {
   #portfolio-dialog .exhibition figcaption { padding-top:6px; min-height:26px; }
   #portfolio-dialog .project-actions { gap:0 20px; }
 }
-@media (max-width:430px) {
+@media (max-width:540px) {
   #portfolio-dialog .chapters .label-full { display:none; }
   #portfolio-dialog .chapters .label-short { display:inline; }
-  #portfolio-dialog [data-k=zephyr] .chapters button { font-size:13px; min-width:38px; justify-content:center; }
+  #portfolio-dialog [data-k=zephyr] .chapters button { min-width:38px; justify-content:center; }
   #portfolio-dialog [data-k=zephyr] .chapters button:before { position:absolute; left:50%; bottom:1px; transform:translateX(-50%); }
+}
+
+/* Keep the original Latin and number sizes in mixed-language copy. */
+#portfolio-dialog .pf-label .zh-meta { font-size:var(--zh-caption); }
+#portfolio-dialog .notes p .latin { font-size:15px; }
+#portfolio-dialog figcaption .latin, #portfolio-dialog footer .latin { font-size:13px; }
+#portfolio-dialog .external .latin, #portfolio-dialog .endnav .latin { font-size:14px; }
+@media (max-width:900px) {
+  #portfolio-dialog .intro p .latin { font-size:15px; }
+  #portfolio-dialog .info dd .latin { font-size:13px; }
+}
+@media (max-width:760px) {
+  #portfolio-dialog .caption p .latin { font-size:15px; }
+  #portfolio-dialog .notes p .latin { font-size:14px; }
+  #portfolio-dialog .notes dl .latin, #portfolio-dialog .external .latin { font-size:13px; }
+  #portfolio-dialog figcaption .latin, #portfolio-dialog footer .latin,
+  #portfolio-dialog .note .latin, #portfolio-dialog .endnav .latin { font-size:12px; }
+}
+@media (max-width:365px) {
+  #portfolio-dialog [data-k=zephyr] .project-actions .external .latin { font-size:12px; }
 }
