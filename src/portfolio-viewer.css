@@ -27,10 +27,10 @@ body:has(#home-actions:not([hidden])) #works-shortcut,
 body.inside-project #works-shortcut {
   display: none;
 }
-body:has(#loading) #works-shortcut {
+/* The loading screen fades out before the tram intro and its Skip button finish. */
+body:has(#loading, #skip-intro:not([hidden])) #works-shortcut {
   left: max(18px, env(safe-area-inset-left));
   right: auto;
-  display: flex;
 }
 body.walking #works-shortcut {
   bottom: auto;
@@ -1191,16 +1191,16 @@ body .pf-gallery button.pswp__button:hover {
   #portfolio-dialog .tools { margin-right:0; }
 }
 @media (max-width:570px) {
-  body:not(:has(#loading)) #works-shortcut { width:44px; padding:0; justify-content:center; }
-  body:not(:has(#loading)) #works-shortcut span { display:none; }
+  body:not(:has(#loading, #skip-intro:not([hidden]))) #works-shortcut { width:44px; padding:0; justify-content:center; }
+  body:not(:has(#loading, #skip-intro:not([hidden]))) #works-shortcut span { display:none; }
 }
 @media (pointer:coarse) {
   #portfolio-dialog .art span { background:#142442bb; color:white; }
 }
 
 @media (max-width:570px) and (min-height:700px) {
-  body:not(.walking):not(:has(#loading)) #works-shortcut { width:auto; padding:0 15px; }
-  body:not(.walking):not(:has(#loading)) #works-shortcut span { display:inline; }
+  body:not(.walking):not(:has(#loading, #skip-intro:not([hidden]))) #works-shortcut { width:auto; padding:0 15px; }
+  body:not(.walking):not(:has(#loading, #skip-intro:not([hidden]))) #works-shortcut span { display:inline; }
 }
 
 #portfolio-dialog footer { gap:12px; }
